@@ -6,7 +6,6 @@ This project performs a **data-driven analysis of crimes against persons in Mont
 
 The analysis applies data preprocessing, statistical analysis, and visualisation techniques to extract meaningful insights from a large real-world crime dataset.
 
----
 
 ## Dataset
 
@@ -21,7 +20,6 @@ Features include:
 * Victim count
 * Geographic coordinates (latitude/longitude)
 
----
 
 ## Key Objectives
 
@@ -34,7 +32,6 @@ The analysis aims to answer several key questions:
 * How does **population density relate to crime patterns**?
 * How efficient are different **police districts at resolving incidents**?
 
----
 
 ## Data Processing
 
@@ -48,7 +45,6 @@ Before analysis, several **data preprocessing and cleaning steps** were performe
 
 These steps ensured the dataset was reliable for further analysis.
 
----
 
 ## Exploratory Data Analysis
 
@@ -65,7 +61,6 @@ The analysis included:
 
 Several visualisations were created to support these insights.
 
----
 
 ## Key Insights
 
@@ -78,7 +73,6 @@ Key findings from the analysis include:
 * Higher **population density correlates with increased crime incidents.**
 * Police districts vary significantly in **crime resolution efficiency.**
 
----
 
 ## Tools and Technologies
 
@@ -89,7 +83,6 @@ Key findings from the analysis include:
 * **Seaborn**
 * **Jupyter Notebook**
 
----
 
 ## Project Structure
 
@@ -105,7 +98,6 @@ crime-analysis/
 └── README.md
 ```
 
----
 
 ## Future Improvements
 
